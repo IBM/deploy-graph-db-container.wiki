@@ -71,11 +71,18 @@ OrientDB is a multi-model NoSQL database as it supports both native graph and do
 
 While one can quickly download and run OrientDB server on their local machine within a few minutes, for team based development/testing, it would be more workable to host it centrally.
 
-The old way for such centralized hosting was to use either dedicated hardware or lease virtual machines from an infrastructure provider leading to higher operating costs. A new way has become possible with the coming together of (a) easy to use Docker containers, (b) Kubernetes - a standardized container orchestration platform, and (c) support from enterprise cloud providers.
+The old way for such centralized hosting was to use either dedicated hardware or lease virtual machines from an infrastructure provider leading to higher operating costs. A new way has become possible with the coming together of following:
+1. Easy to use Docker containers
+2. Kubernetes - a standardized container orchestration platform
+3. Support from enterprise cloud providers
 
 IBM Bluemix Container Service combines Docker and Kubernetes to deliver powerful tools to automate the deployment, operation, scaling, and monitoring of containerized apps over a cluster of independent compute hosts by using the Kubernetes APIs.
 
-This journey gives you step by step instructions for deploying OrientDB container on Bluemix Kubernetes. Steps for storing the desired OrientDB password in Kubernetes secret, and configuring the persistent storage for OrientDB volumes by making use of Kubernetes persistent volume claim are also given. In addition, it shows you how to leverage the Kubernetes feature of getting a shell to a running container, to open the deployed OrientDB's console as well as Gremlin console.
+This journey gives you step by step instructions for:
+* Deploying OrientDB container on Bluemix Kubernetes.
+* Storing the desired OrientDB password in Kubernetes secret.
+* Configuring the persistent storage for OrientDB volumes by making use of Kubernetes persistent volume claim.
+* Opening the deployed OrientDB's console as well as Gremlin console by making use of Kubernetes feature of getting a shell to a running container.
 
 ## Links
 * [MovieLens recommendation engine with OrientDB](http://pizzaconnections.net/2015/03/27/148/) based on Marko Rodriguez’s elegant article on [Graph-Based Movie Recommender Engine](https://markorodriguez.com/2011/09/22/a-graph-based-movie-recommender-engine/)
