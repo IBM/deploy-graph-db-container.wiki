@@ -3,10 +3,10 @@
 Engineering Insights: Leverage IBM Watson and IBM Enterprise Cloud to deliver breakthrough insights with a cognitive approach across the Application Engineering Lifecycle
 
 ## Short Name
-Deploy OrientDB container on Bluemix Kubernetes
+Cloud host a graph database such as OrientDB using Kubernetes
 
 ## Short Description
-
+Quickly and easily deploy OrientDB as a container using Kubernetes
 
 ## Offering Type
 
