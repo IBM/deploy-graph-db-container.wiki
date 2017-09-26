@@ -13,7 +13,7 @@ Deploy OrientDB container on Bluemix Kubernetes
 Cloud
 
 ## Introduction
-
+Graph databases, such as OrientDB, store data in a graph structure consisting of nodes, edges and properties. And by design, they allow simple and fast retrieval of complex hierarchical structures in a much more efficient manner than relational databases. This developer journey shows you how to quickly host OrientDB on IBM Bluemix Container service by using Kubernetes APIs. Such cloud hosted OrientDB can be leveraged for easier collaboration across your development and test teams.
 
 ## Author
 
