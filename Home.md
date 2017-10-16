@@ -30,7 +30,7 @@ N/A
 
 ## Video
 
-https://www.youtube.com/watch?v=SY-x6mlDAlc
+https://www.youtube.com/watch?v=bG3xynJs0T8
 
 # Overview
 [Graph databases](https://en.wikipedia.org/wiki/Graph_database), such as [OrientDB](https://github.com/orientechnologies/orientdb), store data in a graph structure consisting of nodes, edges and properties. Graph databases, by design, allow simple and fast retrieval of complex hierarchical structures in a much more efficient manner than relational databases. [Gremlin](http://tinkerpop.apache.org/gremlin.html) is a standardised graph traversal language for retrieving data from graph databases (the way SQL is for RDBMS).
