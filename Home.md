@@ -68,9 +68,11 @@ This journey gives you step by step instructions for:
 
 ### Blog Title
 
+Deploy OrientDB container on Bluemix Kubernetes
+
 ### Blog Author(s)
 
-
+Shiva Kumar H R
 
 ### Blog Content
 
